@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Windsor_ai__execute_action"
+    ],
+    "deny": [
+      "mcp__Windsor_ai__execute_action(action:delete_*)",
+      "mcp__Windsor_ai__execute_action(action:hide_comment)",
+      "mcp__Windsor_ai__execute_action(action:create_comment)",
+      "mcp__Windsor_ai__execute_action(action:reply_to_*)"
+    ]
+  }
+}
